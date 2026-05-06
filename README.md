@@ -144,4 +144,4 @@ Built as a cybersecurity project demonstrating automated incident response, netw
 
 ## License
 
-This project is for educational and portfolio purposes.
+This project demostrates real life security principles and can be implemented and intergrated into real systems as incident response mechanism.
