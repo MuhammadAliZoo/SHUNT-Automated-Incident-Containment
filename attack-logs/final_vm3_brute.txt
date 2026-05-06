@@ -1,0 +1,32 @@
+Hydra v9.6 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).
+
+Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-03 01:53:03
+[WARNING] the rdp module is experimental. Please test, report - and if possible, fix.
+[DATA] max 4 tasks per 1 server, overall 4 tasks, 31 login tries (l:1/p:31), ~8 tries per task
+[DATA] attacking rdp://20.120.82.40:3389/
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "password" - 1 of 31 [child 0] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "admin" - 2 of 31 [child 1] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "123456" - 3 of 31 [child 2] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "letmein" - 4 of 31 [child 3] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "welcome" - 5 of 31 [child 0] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "password123" - 6 of 31 [child 1] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "admin123" - 7 of 31 [child 2] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "qwerty" - 8 of 31 [child 3] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "abc123" - 9 of 31 [child 0] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "admin123" - 9 of 31 [child 2] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "qwerty" - 9 of 31 [child 3] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "monkey" - 10 of 31 [child 1] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "admin123" - 10 of 31 [child 2] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "qwerty" - 10 of 31 [child 3] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "master" - 11 of 31 [child 2] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "qwerty" - 11 of 31 [child 3] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "abc123" - 11 of 31 [child 0] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "qwerty" - 11 of 31 [child 3] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "abc123" - 11 of 31 [child 0] (0/0)
+[ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "dragon" - 12 of 31 [child 3] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "monkey" - 12 of 31 [child 1] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "monkey" - 12 of 31 [child 1] (0/0)
+[RE-ATTEMPT] target 20.120.82.40 - login "labadmin3" - pass "abc123" - 12 of 31 [child 0] (0/0)
+0 of 1 target completed, 0 valid password found
+[INFO] Writing restore file because 2 server scans could not be completed
+Hydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-03 01:53:11

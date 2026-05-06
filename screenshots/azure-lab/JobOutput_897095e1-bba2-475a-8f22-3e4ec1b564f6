@@ -1,0 +1,66 @@
+03/05/2026, 03:04:33 - Output: ################################################################
+03/05/2026, 03:04:34 - Output: #          AUTOMATED INCIDENT RESPONSE INITIATED               #
+03/05/2026, 03:04:34 - Output: ################################################################
+03/05/2026, 03:04:34 - Output: Compromise detected on: VM1
+03/05/2026, 03:04:34 - Output: Start time: 2026-05-03 02:04:33
+03/05/2026, 03:04:34 - Output: 
+================ PHASE 1: ISOLATION ================
+03/05/2026, 03:04:44 - Output: Current subnet: ProductionSubnet
+03/05/2026, 03:04:48 - Output: Public IP removed
+03/05/2026, 03:04:56 - Output: VM moved to QuarantineSubnet
+03/05/2026, 03:04:56 - Output: ISOLATION COMPLETE
+03/05/2026, 03:04:56 - Output: 
+================ PHASE 2: CREDENTIAL ROTATION ================
+03/05/2026, 03:04:57 - Output: VMs to rotate: VM1, VM2, VM3
+03/05/2026, 03:16:38 - Output: Password rotated for VM1 (user: labadmin): Bz7@sSMu1OmUDEvE
+03/05/2026, 03:17:42 - Output: Password rotated for VM2 (user: labadmin2): Jp1#mtBMFJY1@@y6
+03/05/2026, 03:18:14 - Output: Password rotated for VM3 (user: labadmin3): Jy5!voM!p@oGF36M
+03/05/2026, 03:18:14 - Output: CREDENTIAL ROTATION COMPLETE
+03/05/2026, 03:18:14 - Output: 
+================ PHASE 3: USER NOTIFICATION ================
+03/05/2026, 03:18:16 - Output: ============================================
+03/05/2026, 03:18:16 - Output: SECURITY INCIDENT NOTIFICATION
+03/05/2026, 03:18:16 - Output: ============================================
+03/05/2026, 03:18:16 - Output: Your workstation (VM1) has been isolated
+03/05/2026, 03:18:16 - Output: due to a detected security incident.
+03/05/2026, 03:18:17 - Output: 
+03/05/2026, 03:18:17 - Output: A clean replacement workstation has been prepared.
+03/05/2026, 03:18:17 - Output: 
+03/05/2026, 03:18:17 - Output: CONNECTION DETAILS:
+03/05/2026, 03:18:17 - Output: Clean VM Name: VM2
+03/05/2026, 03:18:17 - Output: Public IP: 20.121.203.23
+03/05/2026, 03:18:17 - Output: Private IP: 10.0.1.5
+03/05/2026, 03:18:17 - Output: Username: labadmin2
+03/05/2026, 03:18:17 - Output: New Password: Jp1#mtBMFJY1@@y6
+03/05/2026, 03:18:17 - Output: 
+03/05/2026, 03:18:17 - Output: INSTRUCTIONS:
+03/05/2026, 03:18:17 - Output: 1. Open Remote Desktop Connection
+03/05/2026, 03:18:17 - Output: 2. Enter the Public IP address above
+03/05/2026, 03:18:17 - Output: 3. Login with the credentials above
+03/05/2026, 03:18:17 - Output: 
+03/05/2026, 03:18:17 - Output: Do NOT attempt to access VM1
+03/05/2026, 03:18:17 - Output: ============================================
+03/05/2026, 03:18:17 - Output: 
+ALL NEW CREDENTIALS:
+03/05/2026, 03:18:17 - Output: ----------------------------------------
+03/05/2026, 03:18:17 - Output: VM: VM2
+03/05/2026, 03:18:17 - Output: Username: labadmin2
+03/05/2026, 03:18:18 - Output: Password: Jp1#mtBMFJY1@@y6
+03/05/2026, 03:18:18 - Output: ----------------------------------------
+03/05/2026, 03:18:18 - Output: VM: VM1
+03/05/2026, 03:18:18 - Output: Username: labadmin
+03/05/2026, 03:18:18 - Output: Password: Bz7@sSMu1OmUDEvE
+03/05/2026, 03:18:18 - Output: ----------------------------------------
+03/05/2026, 03:18:18 - Output: VM: VM3
+03/05/2026, 03:18:18 - Output: Username: labadmin3
+03/05/2026, 03:18:18 - Output: Password: Jy5!voM!p@oGF36M
+03/05/2026, 03:18:18 - Output: ----------------------------------------
+03/05/2026, 03:18:18 - Output: 
+################################################################
+03/05/2026, 03:18:18 - Output: #          INCIDENT RESPONSE COMPLETE                          #
+03/05/2026, 03:18:18 - Output: ################################################################
+03/05/2026, 03:18:18 - Output: Total response time: 824.7866714 seconds
+03/05/2026, 03:18:18 - Output: 1. VM1 isolated in QuarantineSubnet
+03/05/2026, 03:18:18 - Output: 2. All credentials rotated (VM1, VM2, VM3)
+03/05/2026, 03:18:18 - Output: 3. User notified with clean VM details and new credentials
+03/05/2026, 03:18:18 - Output: ################################################################
