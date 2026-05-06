@@ -1,8 +1,5 @@
 # SHUNT: Automated Incident Containment with User Continuity
 
-> _In medicine, a shunt redirects fluid flow from a damaged pathway to a healthy one.  
-> SHUNT redirects legitimate users from a compromised machine to a clean one while isolating the threat._
-
 ## Overview
 
 SHUNT is an automated incident containment system that detects a network compromise, isolates the compromised node, rotates credentials across the network, and redirects the legitimate user to a clean replacement machine — all without human intervention.
